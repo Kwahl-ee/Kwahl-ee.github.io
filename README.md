@@ -4,7 +4,7 @@ A single-page portfolio built with plain HTML and CSS. There is no build step.
 
 ## Edit
 
-- `index.html` holds all the text. Each section starts with an `<!-- EDIT: ... -->` comment.
+- `index.html` holds all the text. Each entry is one `<li class="project">` block.
 - `styles.css` holds the look. Colours and fonts are the variables at the top of the file.
 - To add a résumé, put `resume.pdf` next to `index.html`.
 

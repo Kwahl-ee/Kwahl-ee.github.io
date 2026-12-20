@@ -3,107 +3,163 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name</title>
-  <meta name="description" content="Portfolio of Your Name: selected projects, background and contact details.">
+  <title>Nathan Jew</title>
+  <meta name="description" content="Nathan Jew: robot learning research on humanoids, plus controls, embedded and mechanical projects.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#projects">Skip to projects</a>
+  <a class="skip" href="#research">Skip to research</a>
 
   <header class="site-header">
-    <a class="wordmark" href="#top">Your Name</a>
+    <a class="wordmark" href="#top">Nathan Jew</a>
     <nav aria-label="Sections">
+      <a href="#research">Research</a>
       <a href="#projects">Projects</a>
-      <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="top">
-    <!-- EDIT: intro. One sentence on what you do, one on what you want next. -->
     <section class="intro">
-      <h1>Your Name</h1>
-      <p class="lede">One sentence about what you build or study. A second sentence about what you are looking for next.</p>
+      <h1>Nathan Jew</h1>
+      <p class="lede">I work on robot learning and control for humanoids, from teleoperation and execution layers on real hardware to the controls and mechanical design underneath.</p>
       <p class="links">
-        <a href="https://github.com/your-username">GitHub</a>
-        <a href="resume.pdf">Résumé</a>
-        <a href="mailto:you@example.com">Email</a>
+        <a href="https://github.com/Kwahl-ee">GitHub</a>
       </p>
     </section>
 
-    <!-- EDIT: projects. Copy one <li class="project"> block per project. -->
-    <section id="projects" aria-labelledby="projects-h">
-      <h2 id="projects-h">Projects</h2>
+    <section id="research" aria-labelledby="research-h">
+      <h2 id="research-h">Research</h2>
       <ol class="projects">
         <li class="project">
           <p class="year">2026</p>
           <div>
-            <h3><a href="#">Project title one</a></h3>
-            <p>What the project does, your part in it, and one concrete result such as a number, a demo or an award.</p>
-            <ul class="tags">
-              <li>Tool</li>
-              <li>Language</li>
-              <li>Method</li>
-            </ul>
+            <h3><a href="https://arxiv.org/abs/2607.29172">CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invasive Closed-Loop Iterative Fine-Tuning</a></h3>
+            <p class="meta">Yuxin Chen, Hari Srikanth, <strong>Nathan Jew</strong>, Menglin Wu, Pengcheng Wang, Junli Ren, Masayoshi Tomizuka, Peng Xu, Jinyu Xie, Ran “Thomas” Tian. UC Berkeley, Google DeepMind, NVIDIA Research. <em>Accepted at the Conference on Robot Learning (CoRL) 2026.</em></p>
+            <p>Closed-loop iterative fine-tuning that raised task success from 53% to 96% on a real Unitree G1 humanoid.</p>
+            <p class="links small">
+              <a href="https://arxiv.org/abs/2607.29172">Paper</a>
+              <a href="https://thomaschen98.github.io/clift">Project site</a>
+            </p>
           </div>
         </li>
         <li class="project">
           <p class="year">2026</p>
           <div>
-            <h3><a href="#">Project title two</a></h3>
-            <p>What the project does, your part in it, and one concrete result such as a number, a demo or an award.</p>
-            <ul class="tags">
-              <li>Tool</li>
-              <li>Language</li>
-            </ul>
+            <h3><a href="https://arxiv.org/abs/2609.32250">RoBoSTAR: Next-Scale Autoregressive Sign Language Translation for Humanoid Robots</a></h3>
+            <p class="meta">Yujia Zeng*, Chensheng Peng*, Yuxin Chen*, Alex Shao, <strong>Nathan Jew</strong>, Masayoshi Tomizuka. UC Berkeley. *Equal contribution. <em>Preprint, under review at IEEE RA-L.</em></p>
+            <p>I built the robot execution layer that runs the generated sign motions on a Wuji Hand 2 and a Unitree G1.</p>
+            <p class="links small">
+              <a href="https://arxiv.org/abs/2609.32250">Paper</a>
+              <a href="https://huggingface.co/Ivystream/RoboSTAR">Model</a>
+              <a href="https://github.com/zyjOrz/RoboSTAR">Code</a>
+            </p>
           </div>
         </li>
+      </ol>
+    </section>
+
+    <section id="competition" aria-labelledby="competition-h">
+      <h2 id="competition-h">Competition</h2>
+      <ol class="projects">
         <li class="project">
-          <p class="year">2025</p>
+          <p class="year">2026</p>
           <div>
-            <h3><a href="#">Project title three</a></h3>
-            <p>What the project does, your part in it, and one concrete result such as a number, a demo or an award.</p>
+            <h3>ICRA 2026 “What Bimanuals Can Do” competition, Logistics Picking track</h3>
+            <p>First in the U.S. and third worldwide on a Unitree G1. I deployed NVIDIA’s GEAR-SONIC whole-body teleoperation stack on the robot with multi-camera streaming, and teleoperated it in the competition.</p>
+            <p class="links small">
+              <a href="https://wbcdcompetition.github.io/">Competition site</a>
+            </p>
             <ul class="tags">
-              <li>Tool</li>
-              <li>Method</li>
+              <li>Unitree G1</li>
+              <li>Whole-body teleoperation</li>
+              <li>GEAR-SONIC</li>
             </ul>
           </div>
         </li>
       </ol>
     </section>
 
-    <!-- EDIT: about. Two short paragraphs and the facts on the right. -->
-    <section id="about" aria-labelledby="about-h">
-      <h2 id="about-h">About</h2>
-      <div class="about">
-        <div class="prose">
-          <p>A short paragraph on your background: where you study or work, what you focus on, and how you got into it.</p>
-          <p>A second paragraph on what you are doing now and the kind of work you want to do more of.</p>
-        </div>
-        <dl class="facts">
-          <div><dt>Studying</dt><dd>Degree, school, graduation year</dd></div>
-          <div><dt>Based in</dt><dd>City, region</dd></div>
-          <div><dt>Working with</dt><dd>Three or four tools you use most</dd></div>
-        </dl>
-      </div>
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <ol class="projects">
+        <li class="project">
+          <p class="year">2025–now</p>
+          <div>
+            <h3>Stanford Robosub</h3>
+            <p>Derived the nonlinear dynamics of an 8-thruster autonomous underwater vehicle and wrote its control and state-estimation stack in C++. Designed a 2-DoF underwater manipulator and much of the Gen 3 vehicle structure.</p>
+            <ul class="tags">
+              <li>C++</li>
+              <li>Controls</li>
+              <li>State estimation</li>
+              <li>CAD</li>
+            </ul>
+          </div>
+        </li>
+        <li class="project">
+          <p class="year">2025–now</p>
+          <div>
+            <h3>STAR Rocketry, guidance, navigation and control</h3>
+            <p>Built a Python system-identification pipeline for the motor, gearbox and valve system, and C++ optimal control for liquid-oxygen flow using a Luenberger observer, recursive least squares and LQR.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>C++</li>
+              <li>System ID</li>
+              <li>LQR</li>
+            </ul>
+          </div>
+        </li>
+        <li class="project">
+          <p class="year">2026</p>
+          <div>
+            <h3>Robot bartender on a UR7e arm</h3>
+            <p>A UR7e arm that picks up cups and pours a set amount into a shaker.</p>
+            <ul class="tags">
+              <li>UR7e</li>
+              <li>Manipulation</li>
+            </ul>
+          </div>
+        </li>
+        <li class="project">
+          <p class="year">2026</p>
+          <div>
+            <h3>Nosecone pitot-static probe wind-tunnel study</h3>
+            <p>Team study for ME103 testing how static-port position affects readings on a 3D-printed nosecone in a wind tunnel.</p>
+            <ul class="tags">
+              <li>Wind tunnel</li>
+              <li>Instrumentation</li>
+              <li>3D printing</li>
+            </ul>
+          </div>
+        </li>
+        <li class="project">
+          <p class="year">2025</p>
+          <div>
+            <h3>Power monitoring system</h3>
+            <p>An ESP32 and ESP-NOW system that detects GFCI trips and monitors fridge temperature, with MicroPython firmware and a custom KiCad PCB.</p>
+            <ul class="tags">
+              <li>ESP32</li>
+              <li>MicroPython</li>
+              <li>KiCad</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <!-- EDIT: contact. Replace the address and links. -->
+    <!-- EDIT: contact. Add an email address or LinkedIn link here. -->
     <section id="contact" aria-labelledby="contact-h">
       <h2 id="contact-h">Contact</h2>
-      <p class="contact-line">The best way to reach me is <a href="mailto:you@example.com">you@example.com</a>.</p>
-      <p class="links">
-        <a href="https://github.com/your-username">GitHub</a>
-        <a href="https://www.linkedin.com/in/your-username">LinkedIn</a>
-      </p>
+      <p class="contact-line">Find me on <a href="https://github.com/Kwahl-ee">GitHub</a>.</p>
     </section>
   </main>
 
+
   <footer class="site-footer">
-    <p>© <span id="year">2026</span> Your Name</p>
+    <p>© <span id="year">2026</span> Nathan Jew</p>
   </footer>
 
   <script>
