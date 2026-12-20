@@ -11,42 +11,19 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#research">Skip to research</a>
-
-  <header class="site-header">
-    <a class="wordmark" href="#top">Nathan Jew</a>
-    <nav aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
   <main id="top">
     <section class="intro">
       <h1>Nathan Jew</h1>
-      <p class="lede">Mechanical engineering student at UC Berkeley working on dexterous manipulation and humanoid robots that work reliably on real hardware.</p>
+      <div class="prose">
+        <p>I’m a mechanical engineering student at UC Berkeley and a researcher in Prof. Masayoshi Tomizuka’s Mechanical Systems Control Lab, where I work on getting learned robot policies to run reliably on real humanoids. I’ve built teleoperation and execution layers, and collected data, for the Unitree G1 and the 20-DOF Wuji Hand 2.</p>
+        <p>I’m most interested in dexterous manipulation. Not every part of a task needs a large end-to-end model, so I want to find where a learned model is really needed and where control and lighter models can handle the rest.</p>
+      </div>
       <p class="links">
+        <a href="mailto:nathan.jew@berkeley.edu">Email</a>
         <a href="resume.pdf">Résumé</a>
         <a href="https://github.com/Kwahl-ee">GitHub</a>
         <a href="https://www.linkedin.com/in/nathan-jew-a31314273">LinkedIn</a>
       </p>
-    </section>
-
-    <section id="about" aria-labelledby="about-h">
-      <h2 id="about-h">About</h2>
-      <div class="about">
-        <div class="prose">
-          <p>I’m a researcher in Prof. Masayoshi Tomizuka’s Mechanical Systems Control Lab at UC Berkeley, where I work on getting learned robot policies to run reliably on real humanoids. I’ve built teleoperation and execution layers, and collected data, for the Unitree G1 and the 20-DOF Wuji Hand 2.</p>
-          <p>I’m most interested in dexterous manipulation. Not every part of a task needs a large end-to-end model, so I want to find where a learned model is really needed and where control and lighter models can handle the rest.</p>
-        </div>
-        <dl class="facts">
-          <div><dt>Studying</dt><dd>B.S. Mechanical Engineering, UC Berkeley, May 2027</dd></div>
-          <div><dt>Next</dt><dd>Intended 4+1 M.S. Mechanical Engineering, May 2028</dd></div>
-          <div><dt>Working with</dt><dd>ROS 2, MuJoCo, PyTorch, C++, Python</dd></div>
-        </dl>
-      </div>
     </section>
 
     <section id="research" aria-labelledby="research-h">
@@ -82,8 +59,8 @@
       </ol>
     </section>
 
-    <section id="competition" aria-labelledby="competition-h">
-      <h2 id="competition-h">Competition</h2>
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
       <ol class="projects">
         <li class="project">
           <p class="year">2026</p>
@@ -93,30 +70,13 @@
             <p class="links small">
               <a href="https://wbcdcompetition.github.io/">Competition site</a>
             </p>
-            <ul class="tags">
-              <li>Unitree G1</li>
-              <li>Whole-body teleoperation</li>
-              <li>GEAR-SONIC</li>
-            </ul>
           </div>
         </li>
-      </ol>
-    </section>
-
-    <section id="projects" aria-labelledby="projects-h">
-      <h2 id="projects-h">Projects</h2>
-      <ol class="projects">
         <li class="project">
           <p class="year">2025–26</p>
           <div>
             <h3>Stanford Robosub</h3>
             <p>Derived the nonlinear dynamics of an 8-thruster autonomous underwater vehicle and built its C++ control and state-estimation stack for closed-loop control. Helped design and fabricate a 2-DoF underwater manipulator, hull and electronics housing, operational in three weeks.</p>
-            <ul class="tags">
-              <li>C++</li>
-              <li>Controls</li>
-              <li>State estimation</li>
-              <li>CAD</li>
-            </ul>
           </div>
         </li>
         <li class="project">
@@ -124,10 +84,6 @@
           <div>
             <h3>Robot bartender on a UR7e arm</h3>
             <p>A UR7e arm that picks up cups and pours a set amount into a shaker.</p>
-            <ul class="tags">
-              <li>UR7e</li>
-              <li>Manipulation</li>
-            </ul>
           </div>
         </li>
         <li class="project">
@@ -135,11 +91,6 @@
           <div>
             <h3>Nosecone pitot-static probe wind-tunnel study</h3>
             <p>Team study for ME103 testing how static-port position affects readings on a 3D-printed nosecone in a wind tunnel.</p>
-            <ul class="tags">
-              <li>Wind tunnel</li>
-              <li>Instrumentation</li>
-              <li>3D printing</li>
-            </ul>
           </div>
         </li>
         <li class="project">
@@ -147,23 +98,9 @@
           <div>
             <h3>Power monitoring system</h3>
             <p>An ESP32 and ESP-NOW system that detects GFCI trips and monitors fridge temperature, with MicroPython firmware and a custom KiCad PCB.</p>
-            <ul class="tags">
-              <li>ESP32</li>
-              <li>MicroPython</li>
-              <li>KiCad</li>
-            </ul>
           </div>
         </li>
       </ol>
-    </section>
-
-    <section id="contact" aria-labelledby="contact-h">
-      <h2 id="contact-h">Contact</h2>
-      <p class="links">
-        <a href="mailto:nathan.jew@berkeley.edu">nathan.jew@berkeley.edu</a>
-        <a href="https://www.linkedin.com/in/nathan-jew-a31314273">LinkedIn</a>
-        <a href="https://github.com/Kwahl-ee">GitHub</a>
-      </p>
     </section>
   </main>
 
